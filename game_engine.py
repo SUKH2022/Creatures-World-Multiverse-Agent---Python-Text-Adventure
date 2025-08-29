@@ -6,30 +6,7 @@ import time
 import random
 from enum import Enum
 from save_system import SaveSystem
-
-# Import all missions
-from missions import (
-    mission_1_spider_venom,
-    mission_2_echo_of_ceo, 
-    mission_3_gala_of_lies,
-    mission_4_amnesiac_heir,
-    mission_5_rival_companies,
-    mission_6_bodyguard,
-    mission_7_double_agent,
-    mission_8_auction,
-    mission_9_hacktivist,
-    mission_10_island,
-    mission_11_fantasy_king,
-    mission_12_idol_rivalry,
-    mission_13_superhero,
-    mission_14_regency_romance,
-    mission_15_post_apocalyptic,
-    mission_16_wizards_apprentice,
-    mission_17_detectives_partner,
-    mission_18_virtual_reality,
-    mission_19_chef,
-    mission_20_time_traveler
-)
+from common import type_text, make_choice, print_separator
 
 class RelationshipLevel(Enum):
     STRANGERS = 0

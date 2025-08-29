@@ -4,7 +4,8 @@ missions.py - Enhanced missions with Bunny upgrades and intimate scenes
 
 import time
 import random
-from game_engine import type_text, make_choice, print_separator, intimate_scene
+from common import type_text, make_choice, print_separator
+from game_engine import intimate_scene
 
 def mission_1_spider_venom(game_state):
     """The first mission: Spider Venom"""
